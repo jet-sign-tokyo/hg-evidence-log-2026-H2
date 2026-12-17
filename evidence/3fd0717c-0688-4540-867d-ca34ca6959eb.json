@@ -1,0 +1,63 @@
+{
+  "completed_at": "2026-12-17T07:28:20.342157+00:00",
+  "created_at": "2026-12-17T07:28:17.346446+00:00",
+  "events": [
+    {
+      "entry_hash": "25f1d94746a0fcea43784eb4c95ccfe6653d01418fcdf0cb703244a729b81499",
+      "event_data": {
+        "client_capture_id": "7287e262-19bd-4997-abf6-53cc090fdf34",
+        "device_id": "36d0a688-7c8b-4f6a-b2ea-2d6dd137d117",
+        "member_id": "99bee2c4-def0-497d-8003-d9c900a6c8d8",
+        "purpose_type": "report"
+      },
+      "event_type": "evidence_created",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sequence_number": 1,
+      "timestamp": "2026-12-17T07:28:17.350622+00:00"
+    },
+    {
+      "entry_hash": "98d7a4849547427ce7d6c09b8e70bbfa68464710b30147cd83fae15649d3ed8e",
+      "event_data": {
+        "capture_mode": "online",
+        "checksum_verified": true,
+        "client_sent_at": "2026-12-17T16:28:16.789000+09:00",
+        "clock_offset_seconds": -0.8,
+        "exif_datetime": "2026-12-17T16:28:12.769000+09:00",
+        "location_hash": "f5ad4a456ba027d93bebd6785d2badcae9a5e2adaf68abfe66d4df4022f9211b",
+        "location_status": "ok",
+        "original_hash": "6b91c9b6d75e168492ff29bf38f46cb9125324ec56fc94f342ce2bb0de70796d",
+        "pre_checksum": "6b91c9b6d75e168492ff29bf38f46cb9125324ec56fc94f342ce2bb0de70796d",
+        "queued_at": null,
+        "server_received_at": "2026-12-17T07:28:17.576003+00:00"
+      },
+      "event_type": "original_uploaded",
+      "prev_hash": "25f1d94746a0fcea43784eb4c95ccfe6653d01418fcdf0cb703244a729b81499",
+      "sequence_number": 2,
+      "timestamp": "2026-12-17T07:28:20.334020+00:00"
+    },
+    {
+      "entry_hash": "8b265eeef34907ab7d4b6ca7e55a7feb9fc2f8d355367cf6825faebca14295ed",
+      "event_data": {
+        "thumbnail_hash": "ba66d9818b1fa2ce14e6851c99c11c27ba8dae88f440057457becf9f88507b4c",
+        "thumbnail_path": "thumbnails/3fd0717c-0688-4540-867d-ca34ca6959eb.jpg"
+      },
+      "event_type": "thumbnail_generated",
+      "prev_hash": "98d7a4849547427ce7d6c09b8e70bbfa68464710b30147cd83fae15649d3ed8e",
+      "sequence_number": 3,
+      "timestamp": "2026-12-17T07:28:20.338471+00:00"
+    },
+    {
+      "entry_hash": "1f607fe3e9b8b888d23b3761d65d6f163fbc380a907fc646be209cbfad95f1d5",
+      "event_data": {},
+      "event_type": "evidence_completed",
+      "prev_hash": "8b265eeef34907ab7d4b6ca7e55a7feb9fc2f8d355367cf6825faebca14295ed",
+      "sequence_number": 4,
+      "timestamp": "2026-12-17T07:28:20.342157+00:00"
+    }
+  ],
+  "evidence_id": "3fd0717c-0688-4540-867d-ca34ca6959eb",
+  "final_hash": "1f607fe3e9b8b888d23b3761d65d6f163fbc380a907fc646be209cbfad95f1d5",
+  "purpose_type": "report",
+  "schema_version": 1,
+  "status": "completed"
+}
